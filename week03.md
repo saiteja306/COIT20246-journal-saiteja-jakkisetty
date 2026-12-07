@@ -6,13 +6,21 @@
 
 ## Task 2: Viewing the Addresses
 
+This screenshot exhibits the Get-NetIPConfiguration command that indicates the Bluetooth and Wi-Fi Network Connection interfaces. It includes the DNS servers, gateways, and IPv4 , and IPv6 host addresses. 
+
 ![IP Address](./images/week3-task2-ss1.png)
+
+This screenshot shows the execution of below commands mentioned for Ethernet. It is addressing the link-local IPv4 and link-local IPv6. Without a routed gateway, it is utilised only on the local link. 
 
 ![IP Address](./images/week3-task2-ss2.png)
 
 ## Task 3: Ping Local Router 
 
+In this screenshot, the command executes for Wi-Fi that is discovering IPv6 gateway and default router addresses. 
+
 ![Router ping](./images/week3-task3-ss1.png)
+
+This screenshots indicates the execution of below highlighted command. It is rating 
 
 ![Router ping](./images/week3-task3-ss2.png)
 
