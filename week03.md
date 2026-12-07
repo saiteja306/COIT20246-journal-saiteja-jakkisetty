@@ -14,6 +14,17 @@ This screenshot shows the execution of below commands mentioned for Ethernet. It
 
 ![IP Address](./images/week3-task2-ss2.png)
 
+| Address / Information | Value | Description |
+|---|---|---|
+| IPv4 Address | `192.168.1.146` | Identifies my computer on the local network. |
+| IPv6 Address | `2405:6e00:e58:dd93:d212:6b5c:612b:d6da` | IPv6 address assigned to my Wi-Fi connection. |
+| IPv4 Default Gateway | `192.168.1.1` | Address of the router that connects to the Internet. |
+| IPv6 Default Gateway | `fe80::8282:feff:fe2f:dd2f` | Router's IPv6 gateway address. |
+| DNS Server (IPv4) | `192.168.1.1` | Resolves domain names into IP addresses. |
+| DNS Server (IPv6) | `2405:6e00:e58:dd93::1` | DNS server used for IPv6 queries. |
+| IPv4 Link-local | `169.254.198.130` | Automatically assigned local address on the Ethernet interface. |
+| IPv6 Link-local | `fe80::d305:a4e0:1a60:e34d%9` | Local IPv6 address for the Ethernet interface. |
+
 ## Task 3: Ping Local Router 
 
 In this screenshot, the command executes for Wi-Fi that is discovering IPv6 gateway and default router addresses. 
