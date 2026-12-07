@@ -5,7 +5,13 @@
 
 ## Task 2: Computer Information View
 
+![My PC Info](./images/week2-task2-ss1.png)
 
+![My PC Info](./images/week2-task2-ss2.png)
+
+![My PC Info](./images/week2-task2-ss3.png)
+
+![My PC Info](./images/week2-task2-ss4.png)
 
 ## Task 3: Deploy a Linux Web Server in VirtualBox
 
