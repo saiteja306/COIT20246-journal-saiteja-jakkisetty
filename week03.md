@@ -49,5 +49,14 @@ In this case, the Student Academic Integrity Policy and Procedure case brief has
 
 ![Home Internet](./images/week3-task8-ss1.png)
 
-
 ![Home Internet](./images/week3-task8-ss2.png)
+
+My home Internet connection is provided by Vodafone. I performed a speed test using Ookla Speedtest. The test showed a download speed of 69.71 Mbps, upload speed of 18.86 Mbps, and ping of 35 ms. The selected test server was Telstra, Chatswood. My local IP address was 192.168.1.146.
+
+- Connection type: Home broadband (exact access technology not identified).
+- ISP: Vodafone.
+- Download speed: 69.71 Mbps.
+- Upload speed: 18.86 Mbps.
+- Ping: 35 ms.
+
+Internet performance may vary at different times due to network congestion, the number of connected devices, and ISP traffic. Speed test results show actual available performance, whereas the data rate generally refers to the connection's advertised or maximum capacity.
