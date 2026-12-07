@@ -18,6 +18,15 @@
 
 ## Task 5: Academic Integrity Policy
 
+The CQUniversity’s Student Academic Integrity Policy and Procedure file is downloaded where five breach levels are identified that includes below. 
+- Level 1 Identified – Inappropriate academic misconduct
+- Level 2 Identified – Minor academic misconduct 
+- Level 3 Identified – Moderate academic misconduct
+- Level 4 Identified – Substantial academic misconduct 
+- Level 5 Identified – Serious academic misconduct
+
+![Academic Integrity Policy](./images/StudentAcademicIntegrityPolicy.pdf)
+
 
 ## Task 7: Finding Addresses of a Website
 
