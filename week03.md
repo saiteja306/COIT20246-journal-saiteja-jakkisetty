@@ -27,6 +27,12 @@ This screenshot shows the execution of below commands mentioned for Ethernet. It
 
 ## Task 3: Ping Local Router 
 
+I used Windows PowerShell to identify my default router and test the connection using the Get-NetRoute and Test-Connection commands.
+
+Get-NetRoute -InterfaceIndex 17
+
+Test-Connection "192.168.1.1"
+
 In this screenshot, the command executes for Wi-Fi that is discovering IPv6 gateway and default router addresses. 
 
 ![Router ping](./images/week3-task3-ss1.png)
