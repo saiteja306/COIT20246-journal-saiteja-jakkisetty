@@ -6,14 +6,19 @@
 
 ## Task 2: Viewing the Addresses
 
+![IP Address](./images/week3-task2-ss1.png)
 
-
+![IP Address](./images/week3-task2-ss2.png)
 
 ## Task 3: Ping Local Router 
 
+![Router ping](./images/week3-task3-ss1.png)
 
+![Router ping](./images/week3-task3-ss2.png)
 
 ## Task 4: Ping OpenWRT Linux Server 
+
+![Ping WRT](./images/week3-task4-ss1.png)
 
 
 ## Task 5: Academic Integrity Policy
@@ -30,5 +35,11 @@ The CQUniversity’s Student Academic Integrity Policy and Procedure file is dow
 
 ## Task 7: Finding Addresses of a Website
 
+![Resolve Domain Name](./images/week3-task7-ss1.png)
 
-## Task 8: Home Internet Connectio
+## Task 8: Home Internet Connection
+
+![Home Internet](./images/week3-task8-ss1.png)
+
+
+![Home Internet](./images/week3-task8-ss2.png)
