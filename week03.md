@@ -60,6 +60,30 @@ In this case, the Student Academic Integrity Policy and Procedure case brief has
 
 ![Resolve Domain Name](./images/week3-task7-ss1.png)
 
+Selected website: Commonwealth Bank of Australia – https://www.commbank.com.au
+
+I used Windows PowerShell and the Resolve-DnsName command to retrieve DNS information for the website.
+
+Addressing information identified:
+
+Record type	Result
+
+CNAME	www.commbank.com.au.cdn.cloudflare.net
+
+IPv4 Address 1	162.159.141.172
+
+IPv4 Address 2	172.66.1.168
+
+DNS Provider	Cloudflare
+
+TTL	43 seconds
+
+SOA Name Server	dns.cloudflare.com
+
+Explanation:
+
+I used the PowerShell command Resolve-DnsName "www.commbank.com.au" to identify the website's DNS records. The results showed a CNAME record pointing to Cloudflare and two IPv4 addresses. The SOA record also identified the DNS administrator as Cloudflare. These records help explain how the website's domain name is translated into IP addresses. I could not identify the server's MAC address because DNS queries do not normally provide MAC addresses for remote internet servers.
+
 ## Task 8: Home Internet Connection
 
 ![Home Internet](./images/week3-task8-ss1.png)
