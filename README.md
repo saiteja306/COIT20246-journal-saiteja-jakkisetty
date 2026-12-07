@@ -3,7 +3,7 @@
 ## COIT20246 Networking and Cyber Security Journal
 
 - Student Name: Saiteja Jakkisetty
-- Student ID: 
+- Student ID: 12332714
 - Campus: Sydney
 - Tutor: Mohammad Mohammad
 
