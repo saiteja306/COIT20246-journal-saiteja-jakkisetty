@@ -43,4 +43,11 @@ Because of the AI phrasing is fairly impactful and indicates firmware, both my a
 ## Task 4: Browse to OpenWRT Websites
 
 
+![OpenWRT Pages](./images/week2-task4-ss1.png)
+
+![OpenWRT Pages](./images/week2-task4-ss2.png)
+
+![OpenWRT Pages](./images/week2-task4-ss3.png)
+
+![OpenWRT Pages](./images/week2-task4-ss4.png)
 
