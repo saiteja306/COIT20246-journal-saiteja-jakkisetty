@@ -37,7 +37,24 @@ In this screenshot, the command executes for Wi-Fi that is discovering IPv6 gate
 
 ![Router ping](./images/week3-task3-ss1.png)
 
-This screenshots indicates the execution of below highlighted command. It is rating 
+| Parameter | Value |
+|---|---|
+| Default Router IP Address | `192.168.1.1` |
+| Packet Size | 32 bytes |
+| Number of Ping Replies | 4 |
+| Minimum Delay | 1 ms |
+| Average Delay | 6.75 ms |
+| Maximum Delay | 23 ms |
+
+Calculation:
+
+- Minimum: 1 ms
+- Average: (2 + 1 + 1 + 23) / 4 = 6.75 ms
+- Maximum: 23 ms
+  
+Discussion:
+
+The ping results show that my computer communicates successfully with the local router. The delay varies due to Wi-Fi signal strength, network interference, background applications, router processing time and network traffic. The delay may increase when multiple devices use the network simultaneously.
 
 ![Router ping](./images/week3-task3-ss2.png)
 
