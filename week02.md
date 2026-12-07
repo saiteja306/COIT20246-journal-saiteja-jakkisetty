@@ -33,3 +33,8 @@ Inside the host machine, the VMs (Virtual Machines) is made that is referred to 
 ### Comparison 
 Because of the AI phrasing is fairly impactful and indicates firmware, both my and the AI's summaries that illustrate short and virtualisation networking vividly. Here, my description demonstrates the web interface and safe testing vividly. 
 
+
+## Task 4: Browse to OpenWRT Websites
+
+
+
