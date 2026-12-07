@@ -28,6 +28,13 @@ This screenshots indicates the execution of below highlighted command. It is rat
 
 ![Ping WRT](./images/week3-task4-ss1.png)
 
+The addresses are 10.0.0.15 and 192.168.56.2
+
+Commands used are ip addr and ip link
+
+The command used to capture the packets is
+
+tcpdump -i eth0 -n -w week4-task4-ping.pcap 'arp or icmp'
 
 ## Task 5: Academic Integrity Policy
 
