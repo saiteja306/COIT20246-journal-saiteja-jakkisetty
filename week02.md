@@ -9,6 +9,9 @@
 
 ## Task 3: Deploy a Linux Web Server in VirtualBox
 
+Boot Manager is found from the boot screen. While initiating the linux machine it displayed the boot manager and
+its version.
+
 Commands used to find the kernel are 
 
 uname -r
